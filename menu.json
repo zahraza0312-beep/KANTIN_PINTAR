@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "nama": "Nasi Pecel Madiun",
+        "harga": 12000,
+        "gambar": "hhtps://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+        "status": "Tersedia"
+    },
+    {
+        "id": 2,
+        "nama":"Es teh Manis",
+        "harga": 3000,
+        "gambar": "hhtps://images.unsplash.com/photo-1499636136136210-6f4ee915583e?w=400",
+        "status":"Habis"
+    }
+]
